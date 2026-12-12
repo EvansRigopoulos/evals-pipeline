@@ -1,0 +1,31 @@
+id,query,expected_title,kind,notes
+q01,my shopping came without the eggs,Missing or substituted items,paraphrase,
+q02,"the yoghurt I bought last week was already off when I opened it, can I get my money back",Refund policy,paraphrase,
+q03,how long until the cash shows up back on my card,Refund policy,paraphrase,
+q04,my groceries were meant to be here by 6 and it's now 7,Late deliveries,paraphrase,
+q05,the van still hasn't turned up and the app shows no updates,Late deliveries,paraphrase,
+q06,they swapped my semi-skimmed for whole milk and I don't want it,Missing or substituted items,paraphrase,
+q07,does this cake have anything my coeliac son can't eat,Allergens and dietary information,paraphrase,
+q08,how many minutes should the frozen pizza go in for,Cooking instructions,paraphrase,
+q09,what time do you shut on a Sunday,Store opening hours,paraphrase,
+q10,the lady on the till was really rude to me this morning,Complaints about staff or service,paraphrase,
+q11,are you hiring in the warehouse near Leeds,Jobs and careers,paraphrase,
+q12,I applied for a job three weeks ago and heard nothing back,Jobs and careers,paraphrase,
+q13,refund deadline,Refund policy,keyword,
+q14,late delivery voucher,Late deliveries,keyword,
+q15,missing item,Missing or substituted items,keyword,
+q16,vegan,Allergens and dietary information,keyword,
+q17,oven temperature,Cooking instructions,keyword,
+q18,opening times,Store opening hours,keyword,
+q19,complaint manager,Complaints about staff or service,keyword,
+q20,vacancies,Jobs and careers,keyword,
+q21,my delivery was 3 hours late and half the items were missing,Missing or substituted items,ambiguous,"late + missing; missing needs the action (refund check), late voucher is automatic"
+q22,"the bread was mouldy, I want a refund and I want to complain",Refund policy,ambiguous,"refund + complaint; complaint article is about staff/service, not product quality"
+q23,the driver was rude and threw my bags on the doorstep,Complaints about staff or service,ambiguous,"delivery words but it's a staff complaint, not lateness"
+q24,my substitute has nuts in it and I'm allergic,Allergens and dietary information,ambiguous,substitution + allergen; safety wins
+q25,what time does the Croydon store open on Saturday and can I hand my CV in there,Jobs and careers,ambiguous,"hours + jobs; defensible either way, CV question is the unanswered part"
+q26,do you sell car insurance,,none,
+q27,can you recommend a red wine to go with steak,,none,
+q28,what's the weather like tomorrow,,none,
+q29,how do I reset my password for the app,,none,no account/login article
+q30,do you price match with other supermarkets,,none,

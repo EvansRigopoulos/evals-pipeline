@@ -1,0 +1,29 @@
+[project]
+name = "support-agent"
+version = "0.1.0"
+description = ""
+authors = [
+    {name = "Vaggelis Rigopoulos",email = "evansrigopoulos@gmail.com"}
+]
+requires-python = ">=3.12,<3.14"
+dependencies = [
+    "fastapi[standard] (>=0.165.0,<0.166.0)",
+    "pydantic-settings (>=2.16.3,<3.0.0)",
+    "ollama (>=0.6.3,<0.7.0)",
+    "psycopg[binary,pool] (>=3.3.9,<4.0.0)",
+    "pgvector (>=0.5.1,<0.6.0)"
+]
+
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
+
+[tool.poetry]
+packages = [{ include = "support_agent", from = "src" }]
+
+[dependency-groups]
+dev = [
+    "pytest (>=9.2.0,<10.0.0)",
+    "deepeval (>=4.3.5,<5.0.0)"
+]
