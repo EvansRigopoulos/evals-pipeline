@@ -29,3 +29,13 @@ q27,can you recommend a red wine to go with steak,,none,
 q28,what's the weather like tomorrow,,none,
 q29,how do I reset my password for the app,,none,no account/login article
 q30,do you price match with other supermarkets,,none,
+h01,the lad dropped my crisps on the pavement and just left,Complaints about staff or service,heldout,delivery person behaviour
+h02,what time do you shut on a Sunday evening,Store opening hours,heldout,
+h03,is there anything with sesame in the hummus,Allergens and dietary information,heldout,
+h04,how do I get an old shop job with you,Jobs and careers,heldout,
+h05,they gave me a different brand of beans than I ordered,Missing or substituted items,heldout,
+h06,how hot should the oven be for the chicken pie,Cooking instructions,heldout,
+h07,my order is over an hour past the time I chose,Late deliveries,heldout,
+h08,the chicken was past its date when it turned up so I want a repayment,Refund policy,heldout,
+h09,a cashier was really short with me at the till yesterday,Complaints about staff or service,heldout,
+h10,do you have a branch open on bank holiday Monday,Store opening hours,heldout,
