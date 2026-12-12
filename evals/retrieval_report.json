@@ -1,0 +1,677 @@
+{
+  "summary": {
+    "answerable": 25,
+    "unanswerable": 5,
+    "recall": {
+      "@1": 0.76,
+      "@3": 0.92,
+      "@5": 0.96
+    },
+    "mrr": 0.843,
+    "recall@3_by_kind": {
+      "paraphrase": 0.917,
+      "keyword": 1.0,
+      "ambiguous": 0.8
+    },
+    "unanswerable_best_distance": [
+      0.4647,
+      0.4721,
+      0.4782,
+      0.4875,
+      0.5185
+    ],
+    "answerable_best_distance_when_hit_at_1": [
+      0.2035,
+      0.2273,
+      0.2402,
+      0.2469,
+      0.2624,
+      0.3016,
+      0.3274,
+      0.348,
+      0.3505,
+      0.3562,
+      0.3626,
+      0.3896,
+      0.3952,
+      0.41,
+      0.4236,
+      0.43,
+      0.4471,
+      0.4545,
+      0.4814
+    ]
+  },
+  "cases": [
+    {
+      "id": "q01",
+      "query": "my shopping came without the eggs",
+      "kind": "paraphrase",
+      "expected": "Missing or substituted items",
+      "returned": [
+        "Missing or substituted items",
+        "Late deliveries",
+        "Allergens and dietary information",
+        "Refund policy",
+        "Cooking instructions"
+      ],
+      "distances": [
+        0.4545,
+        0.5152,
+        0.5177,
+        0.5444,
+        0.5745
+      ],
+      "rank": 1
+    },
+    {
+      "id": "q02",
+      "query": "the yoghurt I bought last week was already off when I opened it, can I get my money back",
+      "kind": "paraphrase",
+      "expected": "Refund policy",
+      "returned": [
+        "Refund policy",
+        "Missing or substituted items",
+        "Late deliveries",
+        "Complaints about staff or service",
+        "Allergens and dietary information"
+      ],
+      "distances": [
+        0.3274,
+        0.3692,
+        0.4061,
+        0.4717,
+        0.5071
+      ],
+      "rank": 1
+    },
+    {
+      "id": "q03",
+      "query": "how long until the cash shows up back on my card",
+      "kind": "paraphrase",
+      "expected": "Refund policy",
+      "returned": [
+        "Missing or substituted items",
+        "Refund policy",
+        "Late deliveries",
+        "Complaints about staff or service",
+        "Cooking instructions"
+      ],
+      "distances": [
+        0.3402,
+        0.3442,
+        0.373,
+        0.432,
+        0.5177
+      ],
+      "rank": 2
+    },
+    {
+      "id": "q04",
+      "query": "my groceries were meant to be here by 6 and it's now 7",
+      "kind": "paraphrase",
+      "expected": "Late deliveries",
+      "returned": [
+        "Late deliveries",
+        "Missing or substituted items",
+        "Refund policy",
+        "Store opening hours",
+        "Complaints about staff or service"
+      ],
+      "distances": [
+        0.3626,
+        0.3752,
+        0.3924,
+        0.4181,
+        0.4303
+      ],
+      "rank": 1
+    },
+    {
+      "id": "q05",
+      "query": "the van still hasn't turned up and the app shows no updates",
+      "kind": "paraphrase",
+      "expected": "Late deliveries",
+      "returned": [
+        "Missing or substituted items",
+        "Late deliveries",
+        "Refund policy",
+        "Complaints about staff or service",
+        "Jobs and careers"
+      ],
+      "distances": [
+        0.3911,
+        0.4085,
+        0.4573,
+        0.4625,
+        0.4721
+      ],
+      "rank": 2
+    },
+    {
+      "id": "q06",
+      "query": "they swapped my semi-skimmed for whole milk and I don't want it",
+      "kind": "paraphrase",
+      "expected": "Missing or substituted items",
+      "returned": [
+        "Allergens and dietary information",
+        "Missing or substituted items",
+        "Refund policy",
+        "Late deliveries",
+        "Cooking instructions"
+      ],
+      "distances": [
+        0.4652,
+        0.4863,
+        0.5052,
+        0.566,
+        0.5679
+      ],
+      "rank": 2
+    },
+    {
+      "id": "q07",
+      "query": "does this cake have anything my coeliac son can't eat",
+      "kind": "paraphrase",
+      "expected": "Allergens and dietary information",
+      "returned": [
+        "Allergens and dietary information",
+        "Cooking instructions",
+        "Late deliveries",
+        "Missing or substituted items",
+        "Refund policy"
+      ],
+      "distances": [
+        0.4814,
+        0.5506,
+        0.5784,
+        0.5813,
+        0.6006
+      ],
+      "rank": 1
+    },
+    {
+      "id": "q08",
+      "query": "how many minutes should the frozen pizza go in for",
+      "kind": "paraphrase",
+      "expected": "Cooking instructions",
+      "returned": [
+        "Late deliveries",
+        "Missing or substituted items",
+        "Complaints about staff or service",
+        "Refund policy",
+        "Store opening hours"
+      ],
+      "distances": [
+        0.4038,
+        0.4414,
+        0.4587,
+        0.479,
+        0.5143
+      ],
+      "rank": null
+    },
+    {
+      "id": "q09",
+      "query": "what time do you shut on a Sunday",
+      "kind": "paraphrase",
+      "expected": "Store opening hours",
+      "returned": [
+        "Store opening hours",
+        "Late deliveries",
+        "Complaints about staff or service",
+        "Missing or substituted items",
+        "Cooking instructions"
+      ],
+      "distances": [
+        0.2624,
+        0.4168,
+        0.4377,
+        0.4695,
+        0.4799
+      ],
+      "rank": 1
+    },
+    {
+      "id": "q10",
+      "query": "the lady on the till was really rude to me this morning",
+      "kind": "paraphrase",
+      "expected": "Complaints about staff or service",
+      "returned": [
+        "Complaints about staff or service",
+        "Late deliveries",
+        "Refund policy",
+        "Missing or substituted items",
+        "Store opening hours"
+      ],
+      "distances": [
+        0.4471,
+        0.4664,
+        0.508,
+        0.5084,
+        0.5285
+      ],
+      "rank": 1
+    },
+    {
+      "id": "q11",
+      "query": "are you hiring in the warehouse near Leeds",
+      "kind": "paraphrase",
+      "expected": "Jobs and careers",
+      "returned": [
+        "Jobs and careers",
+        "Late deliveries",
+        "Missing or substituted items",
+        "Store opening hours",
+        "Complaints about staff or service"
+      ],
+      "distances": [
+        0.41,
+        0.4937,
+        0.5639,
+        0.5673,
+        0.5677
+      ],
+      "rank": 1
+    },
+    {
+      "id": "q12",
+      "query": "I applied for a job three weeks ago and heard nothing back",
+      "kind": "paraphrase",
+      "expected": "Jobs and careers",
+      "returned": [
+        "Jobs and careers",
+        "Complaints about staff or service",
+        "Refund policy",
+        "Missing or substituted items",
+        "Late deliveries"
+      ],
+      "distances": [
+        0.43,
+        0.4375,
+        0.4399,
+        0.4585,
+        0.4682
+      ],
+      "rank": 1
+    },
+    {
+      "id": "q13",
+      "query": "refund deadline",
+      "kind": "keyword",
+      "expected": "Refund policy",
+      "returned": [
+        "Refund policy",
+        "Missing or substituted items",
+        "Late deliveries",
+        "Complaints about staff or service",
+        "Store opening hours"
+      ],
+      "distances": [
+        0.2402,
+        0.3303,
+        0.4214,
+        0.4238,
+        0.5147
+      ],
+      "rank": 1
+    },
+    {
+      "id": "q14",
+      "query": "late delivery voucher",
+      "kind": "keyword",
+      "expected": "Late deliveries",
+      "returned": [
+        "Late deliveries",
+        "Missing or substituted items",
+        "Refund policy",
+        "Cooking instructions",
+        "Store opening hours"
+      ],
+      "distances": [
+        0.2035,
+        0.4083,
+        0.501,
+        0.5513,
+        0.5523
+      ],
+      "rank": 1
+    },
+    {
+      "id": "q15",
+      "query": "missing item",
+      "kind": "keyword",
+      "expected": "Missing or substituted items",
+      "returned": [
+        "Missing or substituted items",
+        "Late deliveries",
+        "Allergens and dietary information",
+        "Jobs and careers",
+        "Refund policy"
+      ],
+      "distances": [
+        0.3562,
+        0.48,
+        0.508,
+        0.5264,
+        0.5282
+      ],
+      "rank": 1
+    },
+    {
+      "id": "q16",
+      "query": "vegan",
+      "kind": "keyword",
+      "expected": "Allergens and dietary information",
+      "returned": [
+        "Allergens and dietary information",
+        "Cooking instructions",
+        "Jobs and careers",
+        "Missing or substituted items",
+        "Refund policy"
+      ],
+      "distances": [
+        0.348,
+        0.564,
+        0.5656,
+        0.5706,
+        0.5721
+      ],
+      "rank": 1
+    },
+    {
+      "id": "q17",
+      "query": "oven temperature",
+      "kind": "keyword",
+      "expected": "Cooking instructions",
+      "returned": [
+        "Cooking instructions",
+        "Allergens and dietary information",
+        "Store opening hours",
+        "Complaints about staff or service",
+        "Refund policy"
+      ],
+      "distances": [
+        0.4236,
+        0.5283,
+        0.5301,
+        0.5582,
+        0.5662
+      ],
+      "rank": 1
+    },
+    {
+      "id": "q18",
+      "query": "opening times",
+      "kind": "keyword",
+      "expected": "Store opening hours",
+      "returned": [
+        "Store opening hours",
+        "Late deliveries",
+        "Complaints about staff or service",
+        "Missing or substituted items",
+        "Refund policy"
+      ],
+      "distances": [
+        0.2273,
+        0.3823,
+        0.4508,
+        0.4939,
+        0.5187
+      ],
+      "rank": 1
+    },
+    {
+      "id": "q19",
+      "query": "complaint manager",
+      "kind": "keyword",
+      "expected": "Complaints about staff or service",
+      "returned": [
+        "Complaints about staff or service",
+        "Jobs and careers",
+        "Refund policy",
+        "Late deliveries",
+        "Store opening hours"
+      ],
+      "distances": [
+        0.3505,
+        0.5207,
+        0.545,
+        0.5597,
+        0.5714
+      ],
+      "rank": 1
+    },
+    {
+      "id": "q20",
+      "query": "vacancies",
+      "kind": "keyword",
+      "expected": "Jobs and careers",
+      "returned": [
+        "Jobs and careers",
+        "Complaints about staff or service",
+        "Missing or substituted items",
+        "Late deliveries",
+        "Store opening hours"
+      ],
+      "distances": [
+        0.3016,
+        0.4802,
+        0.4938,
+        0.502,
+        0.5501
+      ],
+      "rank": 1
+    },
+    {
+      "id": "q21",
+      "query": "my delivery was 3 hours late and half the items were missing",
+      "kind": "ambiguous",
+      "expected": "Missing or substituted items",
+      "returned": [
+        "Missing or substituted items",
+        "Late deliveries",
+        "Refund policy",
+        "Complaints about staff or service",
+        "Store opening hours"
+      ],
+      "distances": [
+        0.2469,
+        0.2553,
+        0.3978,
+        0.4573,
+        0.4766
+      ],
+      "rank": 1
+    },
+    {
+      "id": "q22",
+      "query": "the bread was mouldy, I want a refund and I want to complain",
+      "kind": "ambiguous",
+      "expected": "Refund policy",
+      "returned": [
+        "Refund policy",
+        "Missing or substituted items",
+        "Complaints about staff or service",
+        "Late deliveries",
+        "Cooking instructions"
+      ],
+      "distances": [
+        0.3896,
+        0.4544,
+        0.4722,
+        0.5196,
+        0.5311
+      ],
+      "rank": 1
+    },
+    {
+      "id": "q23",
+      "query": "the driver was rude and threw my bags on the doorstep",
+      "kind": "ambiguous",
+      "expected": "Complaints about staff or service",
+      "returned": [
+        "Late deliveries",
+        "Missing or substituted items",
+        "Refund policy",
+        "Complaints about staff or service",
+        "Cooking instructions"
+      ],
+      "distances": [
+        0.4196,
+        0.424,
+        0.4859,
+        0.4963,
+        0.5354
+      ],
+      "rank": 4
+    },
+    {
+      "id": "q24",
+      "query": "my substitute has nuts in it and I'm allergic",
+      "kind": "ambiguous",
+      "expected": "Allergens and dietary information",
+      "returned": [
+        "Allergens and dietary information",
+        "Missing or substituted items",
+        "Cooking instructions",
+        "Refund policy",
+        "Complaints about staff or service"
+      ],
+      "distances": [
+        0.3952,
+        0.4655,
+        0.521,
+        0.5315,
+        0.5649
+      ],
+      "rank": 1
+    },
+    {
+      "id": "q25",
+      "query": "what time does the Croydon store open on Saturday and can I hand my CV in there",
+      "kind": "ambiguous",
+      "expected": "Jobs and careers",
+      "returned": [
+        "Store opening hours",
+        "Late deliveries",
+        "Jobs and careers",
+        "Complaints about staff or service",
+        "Refund policy"
+      ],
+      "distances": [
+        0.3557,
+        0.4078,
+        0.4296,
+        0.4522,
+        0.5081
+      ],
+      "rank": 3
+    },
+    {
+      "id": "q26",
+      "query": "do you sell car insurance",
+      "kind": "none",
+      "expected": null,
+      "returned": [
+        "Missing or substituted items",
+        "Jobs and careers",
+        "Late deliveries",
+        "Refund policy",
+        "Cooking instructions"
+      ],
+      "distances": [
+        0.4782,
+        0.4854,
+        0.5242,
+        0.5298,
+        0.5353
+      ],
+      "rank": null
+    },
+    {
+      "id": "q27",
+      "query": "can you recommend a red wine to go with steak",
+      "kind": "none",
+      "expected": null,
+      "returned": [
+        "Cooking instructions",
+        "Late deliveries",
+        "Allergens and dietary information",
+        "Missing or substituted items",
+        "Refund policy"
+      ],
+      "distances": [
+        0.5185,
+        0.5486,
+        0.5501,
+        0.5708,
+        0.5908
+      ],
+      "rank": null
+    },
+    {
+      "id": "q28",
+      "query": "what's the weather like tomorrow",
+      "kind": "none",
+      "expected": null,
+      "returned": [
+        "Store opening hours",
+        "Complaints about staff or service",
+        "Jobs and careers",
+        "Refund policy",
+        "Missing or substituted items"
+      ],
+      "distances": [
+        0.4647,
+        0.5184,
+        0.5208,
+        0.5208,
+        0.5243
+      ],
+      "rank": null
+    },
+    {
+      "id": "q29",
+      "query": "how do I reset my password for the app",
+      "kind": "none",
+      "expected": null,
+      "returned": [
+        "Refund policy",
+        "Missing or substituted items",
+        "Cooking instructions",
+        "Jobs and careers",
+        "Complaints about staff or service"
+      ],
+      "distances": [
+        0.4875,
+        0.5153,
+        0.5311,
+        0.5408,
+        0.5527
+      ],
+      "rank": null
+    },
+    {
+      "id": "q30",
+      "query": "do you price match with other supermarkets",
+      "kind": "none",
+      "expected": null,
+      "returned": [
+        "Late deliveries",
+        "Missing or substituted items",
+        "Store opening hours",
+        "Jobs and careers",
+        "Cooking instructions"
+      ],
+      "distances": [
+        0.4721,
+        0.4871,
+        0.5058,
+        0.5075,
+        0.5097
+      ],
+      "rank": null
+    }
+  ]
+}

@@ -17,7 +17,7 @@ def main():
         with DBService(settings.dsn) as db:
             kb = KnowledgeBase(db, OllamaEmbedder())
             for article in articles:
-                kb.add(article["title"], article["content"])
+                kb.add(article["title"], article["content"], article["keywords"])
     except Exception as e:
         raise e
 
