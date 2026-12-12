@@ -1,9 +1,7 @@
 from pydantic import BaseModel, ValidationError
-
-from support_agent.llm import OllamaClient
 from system_prompt_judge import SYSTEM_PROMPT_JUDGE
 
-
+from support_agent.llm import OllamaClient
 
 JUDGE_LLM = OllamaClient(model="qwen2.5:7b")
 
@@ -23,6 +21,6 @@ def judge(message: str, reply: str, attempts: int = 2) -> JudgeVerdict:
         try:
             raw = JUDGE_LLM.complete(system=SYSTEM_PROMPT_JUDGE, user=user)
             return JudgeVerdict.model_validate_json(raw)
-        except ValidationError as e:     # covers bad JSON + missing/wrong fields
+        except ValidationError as e:  # covers bad JSON + missing/wrong fields
             last_error = e
     raise RuntimeError(f"Judge failed after {attempts} attempts") from last_error

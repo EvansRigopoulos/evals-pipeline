@@ -7,7 +7,6 @@ from support_agent.database_service import DBService
 from support_agent.routers import health, triage
 
 
-
 @asynccontextmanager
 async def lifespan(app: FastAPI):
     db = DBService(settings.dsn)
@@ -17,6 +16,7 @@ async def lifespan(app: FastAPI):
         yield
     finally:
         db.close()
+
 
 app = FastAPI(title="Support agent", lifespan=lifespan)
 app.include_router(triage.router)

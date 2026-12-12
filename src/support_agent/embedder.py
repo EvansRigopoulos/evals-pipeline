@@ -1,11 +1,10 @@
-
-
 from typing import Protocol
+
 import ollama
 
+
 class Embedder(Protocol):
-    def embed(self, text: str) -> list[float]:
-        ...
+    def embed(self, text: str) -> list[float]: ...
 
 
 class OllamaEmbedder:

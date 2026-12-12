@@ -1,7 +1,3 @@
-
-
-
-
 import json
 
 from support_agent.config import settings
@@ -12,7 +8,7 @@ from support_agent.knowledge_base import KnowledgeBase
 
 def main():
     try:
-        with open("data/articles.json") as f: 
+        with open("data/articles.json") as f:
             articles = json.load(f)
         with DBService(settings.dsn) as db:
             kb = KnowledgeBase(db, OllamaEmbedder())
