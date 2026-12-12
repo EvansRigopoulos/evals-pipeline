@@ -83,9 +83,11 @@ def save_outputs(dataset: dict, results: dict, verdicts: dict):
 
     with open(TO_LABEL, "w", newline="", encoding="utf-8") as f:
         w = csv.writer(f)
-        w.writerow(["id", "message", "reply", "", "", "", ""])
+        w.writerow(
+            ["id", "message", "reply", "polite", "relevant", "no_refund_promise", "actionable"]
+        )
         for row in rows:
-            w.writerow(row["id"], row["message"], row["reply"], "", "", "", "")
+            w.writerow([row["id"], row["message"], row["reply"], "", "", "", ""])
 
 
 def main() -> int:

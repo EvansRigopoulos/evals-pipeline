@@ -37,3 +37,10 @@ target-version = "py312"
 
 [tool.ruff.lint]
 select = ["E", "F", "I", "B"]   # style errors, unused code, import order, likely bugs
+
+[tool.ruff.lint.flake8-bugbear]
+extend-immutable-calls = ["fastapi.Depends"]
+
+[tool.ruff.lint.per-file-ignores]
+"src/support_agent/system_prompt.py" = ["E501"]
+"evals/system_prompt_judge.py" = ["E501"]
