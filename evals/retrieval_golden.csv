@@ -39,3 +39,11 @@ h07,my order is over an hour past the time I chose,Late deliveries,heldout,
 h08,the chicken was past its date when it turned up so I want a repayment,Refund policy,heldout,
 h09,a cashier was really short with me at the till yesterday,Complaints about staff or service,heldout,
 h10,do you have a branch open on bank holiday Monday,Store opening hours,heldout,
+u01,can I change my delivery address after ordering,,none,tricky: delivery words but no article covers it
+u02,do you deliver to Ireland,,none,tricky: delivery words
+u03,how do I earn and spend loyalty points,,none,no loyalty article
+u04,do you sell gift cards,,none,
+u05,where is your head office,,none,tricky: shares words with jobs/stores
+u06,can I return a jumper I bought in store,,none,tricky: return/refund words but non-food
+u07,what is the price of a pint of milk,,none,pricing not covered
+u08,how do I delete my account,,none,no account article

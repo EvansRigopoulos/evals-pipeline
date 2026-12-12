@@ -4,3 +4,4 @@ __pycache__/
 .env
 .deepeval/.vscode/
 FINISH-PLAN.md
+retrieval_report.json
